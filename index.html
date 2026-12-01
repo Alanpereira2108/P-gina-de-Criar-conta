@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar conta | Pequeno Forno</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+</head>
+
+<body class="base_login">
+
+    <header class="cabecalho">
+
+            <a href="index.html" class="logo" aria-label="Pequeno Forno, página inicial">
+                <svg viewBox="284 36 112 112" aria-hidden="true">
+                    <rect x="288" y="40" width="104" height="104" rx="16" fill="none" stroke="currentColor" stroke-width="3"/>
+                    <line x1="306" y1="62" x2="374" y2="62" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M308 130 V102 a32 32 0 0 1 64 0 V130 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+                    <ellipse cx="340" cy="118" rx="17" ry="9" fill="currentColor"/>
+                    <line x1="332" y1="114" x2="336" y2="122" stroke="#4c2318" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="340" y1="113" x2="344" y2="121" stroke="#4c2318" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <span class="logo-texto">
+                    <strong>pequeno forno</strong>
+                    <small>pães artesanais</small>
+                </span>
+            </a>
+
+            <a href="index.html" class="voltar">
+                <i class="ti ti-arrow-left"></i> Voltar ao site
+            </a>
+
+    </header>
+
+    <div class="conteudo">
+        <main class="card">
+            <h2>Criar conta</h2>
+
+            <form action="#" method="post">
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" autocomplete="name" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="voce@email.com" autocomplete="email" required>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" placeholder="Mínimo de 8 caracteres" autocomplete="new-password" minlength="8" required>
+                </div>
+
+                <div class="campo">
+                    <label for="confirmar">Confirmar senha</label>
+                    <input type="password" id="confirmar" name="confirmar" placeholder="Repita a senha" autocomplete="new-password" required>
+                </div>
+
+                <label class="termos">
+                    <input type="checkbox" name="termos" required>
+                    <span>Li e aceito os <a href="#">termos de uso</a> e a <a href="#">política de privacidade</a>.</span>
+                </label>
+
+                <button type="submit" class="botao">Criar conta</button>
+            </form>
+        </main>
+
+        <p class="cadastro">Já tem uma conta? <a href="index.html">Entrar</a></p>
+
+        <div class="contato">
+            <p>Fale com a gente</p>
+
+            <div class="redes">
+                <a href="https://instagram.com/SEUUSUARIO"><i class="ti ti-brand-instagram"></i></a>
+                <a href="https://wa.me/5511999999999"><i class="ti ti-brand-whatsapp"></i></a>
+                <a href="https://facebook.com/SEUUSUARIO"><i class="ti ti-brand-facebook"></i></a>
+                <a href="mailto:contato@seudominio.com"><i class="ti ti-mail"></i></a>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
